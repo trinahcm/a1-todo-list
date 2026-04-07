@@ -5,31 +5,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Basic TODO list for IN4MATX 285">
 
-    <!-- Google Font: Roboto -->
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
+    <!-- Google Font: Inter & Syne-->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap" rel="stylesheet">
     <!-- font awesome (https://fontawesome.com) for basic icons; source: https://cdnjs.com/libraries/font-awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
     <link rel="stylesheet" href="style.css">
-    <link rel="checkmark" href="favicon.ico">
+    <link rel="star" href="favicon.ico">
     <title>TODO list</title>
 
 </head>
 
 <body>
-    <div id="header">
-        <h1>You got this!</h1>
-    </div>
+    <div class="flex-container">
+        <div class="column-left">
+            <div id="banner">
+                <img src="cat.gif" alt="Cat on a retro arcade machine." style="width:500px; height:auto; border-radius: 16px">
+            </div>
+        </div>
 
-    <form>
-        <input type="text" placeholder="What's your task?">
-        <button class="todo-btn" type="submit">Add it!</button>
-    </form>
+    <div class="column-right">
+        <p>TRINAH'S TO-DO LIST</p>
 
-  <div>
+        <div id="header">
+            <h4>⋆.˚ You got this! ⟡ ࣪ ˖</h4>
+        </div>
+        
+        <form>
+            <input type="text" placeholder="What's your task?">
+            <button class="todo-btn" type="submit">Add it!</button>
+        </form>
         <ul class="todo-list">
             <!--Part 1: add items for "Create Checklist", "Style Webpage", and "Add Animations"-->
+            <div class="todo-div completed">
+                <li>⟢ Create Checklist</li>
+                <button class="check-btn">
+                    <i class="fas fa-check"></i>
+                </button>
+                <button class="delete-btn">
+                    <i class="fas fa-trash"></i>
+                </button>
+            </div>
+            <div class="todo-div">
+                <li>⟢ Style Webpage</li>
+                <button class="check-btn">
+                    <i class="fas fa-check"></i>
+                </button>
+                <button class="delete-btn">
+                    <i class="fas fa-trash"></i>
+                </button>
+            </div>
+            <div class="todo-div">
+                <li>⟢ Add Animations</li>
+                <button class="check-btn">
+                    <i class="fas fa-check"></i>
+                </button>
+                <button class="delete-btn">
+                    <i class="fas fa-trash"></i>
+                </button>
+            </div>
         </ul>
     </div>
     

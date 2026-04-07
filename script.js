@@ -5,6 +5,8 @@ toDoBtn.addEventListener('click', addToDo);
 let toDoList = document.querySelector('.todo-list');
 toDoList.addEventListener('click', checkToDos);
 
+let bulletPoint = "⟢ ";
+
 //Checks when the add button is clicked on
 function addToDo(event) {
     // Prevents form from submitting and reloading
@@ -21,7 +23,7 @@ function addToDo(event) {
 
         // Create a list item to nest in div
         let newToDo = document.createElement('li');
-        newToDo.innerText = toDoInput.value;
+        newToDo.innerText = bulletPoint + toDoInput.value;
         toDoDiv.appendChild(newToDo);
 
         // Create button to check off todo
